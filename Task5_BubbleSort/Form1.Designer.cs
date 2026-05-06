@@ -28,12 +28,43 @@
         /// </summary>
         private void InitializeComponent()
         {
-            this.components = new System.ComponentModel.Container();
-            this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-            this.ClientSize = new System.Drawing.Size(800, 450);
-            this.Text = "Form1";
+            listBoxArray = new ListBox();
+            btnSort = new Button();
+            SuspendLayout();
+            // 
+            // listBoxArray
+            // 
+            listBoxArray.FormattingEnabled = true;
+            listBoxArray.Location = new Point(12, 12);
+            listBoxArray.Name = "listBoxArray";
+            listBoxArray.Size = new Size(741, 304);
+            listBoxArray.TabIndex = 0;
+            // 
+            // btnSort
+            // 
+            btnSort.Location = new Point(348, 339);
+            btnSort.Name = "btnSort";
+            btnSort.Size = new Size(94, 29);
+            btnSort.TabIndex = 1;
+            btnSort.Text = "button1";
+            btnSort.UseVisualStyleBackColor = true;
+            btnSort.Click += btnSort_Click;
+            // 
+            // Form1
+            // 
+            AutoScaleDimensions = new SizeF(8F, 20F);
+            AutoScaleMode = AutoScaleMode.Font;
+            ClientSize = new Size(800, 450);
+            Controls.Add(btnSort);
+            Controls.Add(listBoxArray);
+            Name = "Form1";
+            Text = "Form1";
+            ResumeLayout(false);
         }
 
         #endregion
+
+        private ListBox listBoxArray;
+        private Button btnSort;
     }
 }
